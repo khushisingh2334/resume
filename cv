@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY RESUME</title>
+</head>
+<body>
+    <table border="10" width="100%">
+        <tr>
+            <th colspan="2" align="center"><h1><b>MY RESUME</b></h1></th>
+        </tr>
+
+        <tr>
+            <td><b>KHUSHI KUMARI</b>
+                <p>B.Tech (AI & ML), Semester - 3rd, Amity University Patna<br> Seeking a role of intern. </p>
+           </td>
+
+           <td rowspan="3">
+            <img src="WhatsApp Image 2025-09-18 at 08.46.33.jpeg" height="300px">
+           </td>
+           <tr>
+            <td>Mobile No:- 1234567890
+            <p>Email:- khushikumari@gmail.com</p>
+            </td>
+           </tr>
+        <tr>
+            <td>Linkedin | Github</td>
+        </tr>
+
+        <tr>
+            <td><b>Education:</b>
+            <p><ul>
+                <li>Passed 10th grade from "RESONANCE INTERNATIONAL SCHOOL", with 85.2%.</li>
+                <li>Passed 12th grade from "RESONANCE INTERNATIONAL SCHOOL", with 83%.</li>
+                <li>Currently pursuing B.Tech from Amity University Patna, India.</li>
+            </ul></p></td>
+
+
+            <td valign="top"><b>Summary:</b><br>
+            <p>Completed Intro to Python(Edlernity).<br>Experienced in AI in Digital marketing.</p>
+            </td>
+            
+        </tr>
+
+        <tr>
+          <td>
+           <strong>Extra Curricular Activities:</strong><br>
+            
+           <p> Know all types of sports. <br>Took part in "CRICKET" in Sangathan 2024.(2ND RUNNER UP)
+            <br>Participated in "Treasure Hunt" in Carnivalsque 4.0.
+           </p>
+          </td>
+
+           <td valign="top"><strong>Certifications:</strong><br>
+            <p><ul>
+                <li>Got offer letter from Edlernity.</li>
+                <li>Got certification for learning python in Edlernity.</li>
+            </ul></p>
+           </td>
+           
+        </tr>
+
+        <tr>
+            <td colspan="2"><b>Other Skills:</b><br>
+                <p><ul>
+                    <li>Leadership skills</li>
+                    <li>Communication skills</li>
+                    <li>Teamwork & collaboration</li>
+                    <li>Conflict resolution</li>
+                    <li>Work ethics and responsibility</li>
+                    <li>Time Management</li>
+                    <li> Social Media Content creator and Video editor</li>
+                    <li>Digital Marketting</liJ>
+                </ul></p>
+
+            
+            </td>
+        </tr>
+
+    </table>
+    
+</body>
+</html>
